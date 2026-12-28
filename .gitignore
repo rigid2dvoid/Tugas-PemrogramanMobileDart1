@@ -1,0 +1,32 @@
+# PDF, PPT, Slide presentations
+*.pdf
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.tar.gz
+
+# Flutter / Dart build & cache artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+bin/
+
+# Android / Gradle artifacts
+.gradle/
+local.properties
+*.iml
+.idea/
+.vscode/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
